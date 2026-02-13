@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Event Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <!-- HEADER -->
+        <header class="page-header">
+            <div class="title-wrap">
+                <span class="title-icon">🎯</span>
+                <h1>Smart Event Dashboard</h1>
+            </div>
+            <p class="subtitle">Manage and organize your events efficiently</p>
+        </header>
+
+        <!-- MAIN GRID -->
+        <div class="grid">
+
+            <!-- ADD EVENT CARD -->
+            <div class="card add-card">
+                <h2>Add New Event</h2>
+
+                <form id="eventForm">
+
+                    <label class="field">
+                        <span>Event Title:</span>
+                        <input type="text" id="title" required>
+                    </label>
+
+                    <label class="field">
+                        <span>Event Date:</span>
+                        <input type="date" id="date" required>
+                    </label>
+
+                    <label class="field">
+                        <span>Category:</span>
+                        <select id="category">
+                            <option value="Conference">Conference</option>
+                            <option value="Workshop">Workshop</option>
+                            <option value="Meetup">Meetup</option>
+                            <option value="Webinar">Webinar</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </label>
+
+                    <label class="field">
+                        <span>Description:</span>
+                        <textarea id="description" rows="3"></textarea>
+                    </label>
+
+                    <button type="submit" class="btn primary">
+                        Add Event
+                    </button>
+
+                </form>
+            </div>
+
+            <!-- EVENTS CARD -->
+            <div class="card events-card">
+                <div class="events-header">
+                    <h2>My Events</h2>
+
+                    <div class="actions">
+                        <button id="clearEvents" class="btn ghost">
+                            Clear All Events
+                        </button>
+
+                        <button id="sampleEvents" class="btn ghost">
+                            Add Sample Events
+                        </button>
+                    </div>
+                </div>
+
+                <div id="eventsList" class="events-list">
+                    <p class="empty">No events yet. Add your first event!</p>
+                </div>
+            </div>
+
+            <!-- DOM DEMO CARD -->
+            <div class="card demo-card">
+                <h2>DOM Manipulation Demo</h2>
+
+                <div class="demo-row">
+                    <span class="demo-label">You Pressed:</span>
+                    <span id="keyPressed" class="demo-value">None</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
